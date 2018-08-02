@@ -1,8 +1,8 @@
-# Welcome to the [Jenkins](https://jenkins.use.ucdp.net/) wiki!
+# Welcome to the [Jenkins](https://jenkins.net/) wiki!
 
 ## Pre-Installation Tasks
 
-1) Create a Jenkins system admin user with e-mail access ( `Jenkins@universalorlando.com` ).
+1) Create a Jenkins system admin user with e-mail access ( `Jenkins@abhilash.com` ).
 
 2) Request Jenkins user to have access to all the Github repositories If not use one of the Administrator user account to access Github.
 
@@ -33,7 +33,7 @@
 
 `The key fingerprint is:`
 
-`90:74:ab:86:b3:83:k9:05:b3:t7:b6:c6:5f:ff:86:a9 **user@hostmachine**`
+`87080:89879:89:82 **user@hostmachine**`
 
 `The key's randomart image is:`
 
@@ -76,9 +76,9 @@ slave machine
 
    `cat authorized_keys`
 
-  `ssh-rsa hdsfhgfghsdghfsgdfgsajdfguewrhfdge2767283kadjgagd73ikjjqw3ry7hsgd7463kqdje736w =user@nodemachine`
+  `ssh-rsa hgdhfsgjhgfkjgdsfhjgdshjgds =user@nodemachine`
 
-6) Create the SSH Keys on all slaves and add to the public key to the Github repository @ https://usolxpgithub01.use.ucdp.net/settings/keys
+6) Create the SSH Keys on all slaves and add to the public key to the Github repository @ https://github.net/settings/keys
 
 7) Add the SSH Keys to all the GitHub Repositories.
 
@@ -592,7 +592,7 @@ https://github.com/codepath/android_guides/wiki/Installing-Android-SDK-Tools
 yum group install "Development tools"
 
 **Mac Node setup**
-[MacNodeSetup](https://usolxpgithub01.use.ucdp.net/universal-parks-technology/uo-com-taskrunner/wiki/MacNode)
+[MacNodeSetup](https://github.net/universal-parks-technology/uo-com-taskrunner/wiki/MacNode)
 
 **Jenkins Upgrade**
 
@@ -600,22 +600,22 @@ yum group install "Development tools"
 >`systemctl stop jenkins`
 
 #change directory and remove the backup war
->`cd /home/use.ucdp.net/206544816/jenkins_bkup/ ;`
+>`cd /home/us.net/abhilash/jenkins_bkup/ ;`
 >`rm -rf jenkins.war;`
 
 #copy the existing war to the backup location
->`cp -r /usr/lib/jenkins/jenkins.war /home/use.ucdp.net/206544816/jenkins_bkup/ ;`
+>`cp -r /usr/lib/jenkins/jenkins.war /home/us.net/abhilash/jenkins_bkup/ ;`
 
 #download the new jenkins war
 
->`cd /home/use.ucdp.net/206544816/downloads/;`
+>`cd /home/us.net/abhilash/downloads/;`
 >`rm -rf jenkins.war;`
 >`wget  http://updates.jenkins-ci.org/download/war/2.131/jenkins.war ;`
 
 #remove the existing jenkins war 
 >`cd  /usr/lib/jenkins/;`
 >`rm -rf jenkins.war ;`
->`cp -r /home/use.ucdp.net/206544816/downloads/jenkins.war /usr/lib/jenkins/ ;`
+>`cp -r /home/use.net/abhilash/downloads/jenkins.war /usr/lib/jenkins/ ;`
 >`systemctl start jenkins`
 >`sleep 5m ;`
 

@@ -266,7 +266,7 @@ If nothing is displayed git is not installed run
 `sudo yum install git`
 
 ## Example
-`[root@usor7pjks01 ~]$ yum install git`
+`[root@server01 ~]$ yum install git`
 
 `Loaded plugins: package_upload, product-id, search-disabled-repos, subscription-manager`
 
@@ -399,7 +399,7 @@ If nothing is displayed git is not installed run
   `perl-TermReadKey.x86_64 0:2.30-20.el7`
 
 `Complete!`
-`[root@usor7pjks01 ~]$`
+`[root@server01~]$`
 
 12) Import the Git cerftificate to Jenkins Master and Slaves. (Initial Setup)
 
@@ -458,9 +458,9 @@ Enable security : `Enabled`
 
 Domain Name : `use.ucdp.net`
 
-Domain controller : `uso12pads10.use.ucdp.net:3268`
+Domain controller : ``
 
-Bind DN	: `cn=PuppetService,ou="UO Service Accounts",dc=use,dc=ucdp,dc=net`
+Bind DN	: ``
 
 Bind Password : 
 		
@@ -489,9 +489,9 @@ Agents launched via Java webstart.
 
 Labels: WINDOWS
 
-1. uso12pjks01
+1. server01
 
-2. uso12pjks02
+2. server02
 
 Remote root directory:  D:\Jenkins\
 
@@ -535,15 +535,15 @@ Run the below command to register the required key in the registry.
 
 Labels:  Linux
 
-1. USOR7PJKS01
+1. server01
 
-2. USOR7PJKS02
+2. server02
 
 Remote root directory : /var/lib/jenkins
 
 * **iMacPro**
 
-1. MobileServer.use.ucdp.net
+1. MobileServer.net
 
 user: mobileserver
 

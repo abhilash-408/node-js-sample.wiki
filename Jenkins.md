@@ -593,3 +593,31 @@ yum group install "Development tools"
 
 **Mac Node setup**
 [MacNodeSetup](https://usolxpgithub01.use.ucdp.net/universal-parks-technology/uo-com-taskrunner/wiki/MacNode)
+
+**Jenkins Upgrade**
+
+#stop the jenkins service
+>`systemctl stop jenkins`
+
+#change directory and remove the backup war
+>`cd /home/use.ucdp.net/206544816/jenkins_bkup/ ;`
+>`rm -rf jenkins.war;`
+
+#copy the existing war to the backup location
+>`cp -r /usr/lib/jenkins/jenkins.war /home/use.ucdp.net/206544816/jenkins_bkup/ ;`
+
+#download the new jenkins war
+
+>`cd /home/use.ucdp.net/206544816/downloads/;`
+>`rm -rf jenkins.war;`
+>`wget  http://updates.jenkins-ci.org/download/war/2.131/jenkins.war ;`
+
+#remove the existing jenkins war 
+>`cd  /usr/lib/jenkins/;`
+>`rm -rf jenkins.war ;`
+>`cp -r /home/use.ucdp.net/206544816/downloads/jenkins.war /usr/lib/jenkins/ ;`
+>`systemctl start jenkins`
+>`sleep 5m ;`
+
+#check status of the service
+>`systemctl status jenkins.service`

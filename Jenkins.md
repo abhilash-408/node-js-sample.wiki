@@ -1,3 +1,4 @@
+dzdo su -s /bin/bash root/jenkins
 # Welcome to the [Jenkins](https://jenkins.net/) wiki!
 
 ## Pre-Installation Tasks
